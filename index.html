@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guangzhi Deng 邓广智</title>
+<meta name="claude:search" content="A bilingual (English and Chinese) academic personal homepage for a cognitive neuroscience researcher. Visitors read a short bio, research interests, publications, education, fellowships, honors and contact details, and can switch the language. It is a plain, single-column academic page in black text on white with thin rules and a small portrait.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141616);--ink:light-dark(#1b1d1e,#e4e6e6);--mut:light-dark(#5d6366,#a3aaad);--rule:light-dark(#e2e4e5,#2c3132);--link:light-dark(#0b5d63,#7cc6cc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+main,.bar{max-width:800px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left,0px))}
+h1,h2{font-weight:600;line-height:1.2;margin:0}
+h2{font-size:20px;margin:48px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
+h3{font-size:16px;font-weight:600;margin:22px 0 6px}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+p{margin:0 0 12px}
+.m{color:var(--mut)}
+:root[data-l=zh] .en{display:none}:root:not([data-l=zh]) .zh{display:none}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--rule)}
+.bar{display:flex;align-items:center;gap:4px;min-height:52px}
+.bar .nm{margin-right:auto;font-weight:600;color:var(--ink);white-space:nowrap}
+.nav{display:flex}
+.nav a{padding:12px 9px;font-size:15px;color:var(--mut);white-space:nowrap}
+.nav a:hover{color:var(--ink);text-decoration:none}
+#lang{font:inherit;font-size:14px;min-height:40px;min-width:56px;margin-left:6px;border:1px solid var(--rule);border-radius:6px;background:transparent;color:var(--ink);cursor:pointer}
+@media(max-width:700px){.nav{display:none}}
+</style>
+<header>
+  <div class="bar">
+    <a class="nm" href="#about">Guangzhi Deng</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#research"><span class="en">Research</span><span class="zh">研究</span></a>
+      <a href="#publications"><span class="en">Publications</span><span class="zh">论文</span></a>
+      <a href="#education"><span class="en">Education</span><span class="zh">经历</span></a>
+      <a href="#honors"><span class="en">Honors</span><span class="zh">荣誉</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="zh">联系</span></a>
+    </nav>
+    <button id="lang" type="button" aria-label="Switch language / 切换语言"><span class="en">中文</span><span class="zh">EN</span></button>
+  </div>
+</header>
+
+<main>
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:start;padding-top:44px}
+.top h1{font-size:32px}
+.top h1 span{font-weight:400;color:var(--mut);font-size:24px;margin-left:10px}
+.top .pos{margin:10px 0 12px}
+.top img{width:136px;height:auto;border-radius:6px;border:1px solid var(--rule)}
+.links{font-size:15px}
+.links a{margin-right:14px;white-space:nowrap}
+@media(max-width:520px){.top{grid-template-columns:minmax(0,1fr)}.top img{width:104px;order:-1}}
+</style>
+<section id="about">
+  <div class="top">
+    <div>
+      <h1>Guangzhi Deng<span>邓广智</span></h1>
+      <p class="pos en">PhD Candidate in Psychology, Beijing Normal University<br>Visiting Scholar &amp; Research Associate, Department of Psychiatry and Behavioral Sciences, Stanford University</p>
+      <p class="pos zh">北京师范大学心理学部 博士研究生<br>斯坦福大学医学院精神病学与行为科学系 联合培养博士 &amp; Research Associate</p>
+      <p class="links m">guangzhideng@mail.bnu.edu.cn · gdeng@stanford.edu<br>
+        <a href="https://orcid.org/0000-0002-9635-7455">ORCID</a><a href="https://www.researchgate.net/profile/Guangzhi-Deng-2">ResearchGate</a><a href="https://github.com/GuangzhiDeng">GitHub</a></p>
+    </div>
+    <img src="photo.jpg" alt="Portrait of Guangzhi Deng" width="136" height="174">
+  </div>
+  <p class="en" style="margin-top:20px">I study how decision-making and emotion interact, with a focus on aberrant decision mechanisms in anxiety and depression and their developmental neural markers. My work combines human intracranial recordings (sEEG), scalp EEG, computational modeling and deep learning, spanning behavior, neural circuits and development from childhood to adolescence. I am advised by Prof. Pengfei Xu at BNU and Prof. Vinod Menon at Stanford.</p>
+  <p class="zh" style="margin-top:20px">我的研究关注决策与情绪的交互机制，特别是焦虑、抑郁等情绪障碍中的异常决策机制及其发育神经标志物。研究方法包括颅内脑电（sEEG）、头皮脑电、计算建模与深度学习，从行为计算、神经环路到儿童青少年发育多个层面开展。导师为北京师范大学徐鹏飞教授与斯坦福大学 Vinod Menon 教授。</p>
+  <p class="en">I am seeking faculty and postdoctoral positions starting in 2027.</p>
+  <p class="zh">目前正在寻求 2027 年起的教职与博士后岗位。</p>
+</section>
+
+<style>
+.ri{margin:0;padding-left:22px}
+.ri li{margin:0 0 8px}
+</style>
+<section id="research">
+  <h2><span class="en">Research interests</span><span class="zh">研究方向</span></h2>
+  <ol class="ri en">
+    <li><b>Computational neural mechanisms of value-based decision-making</b>: dynamic information flow and network circuits in risky choice and reward/punishment learning, using sEEG and computational models.</li>
+    <li><b>Decision–emotion interaction</b>: emotional prediction errors and how emotion shapes choice, using gamified naturalistic paradigms and reinforcement-learning models.</li>
+    <li><b>Computational psychiatry</b>: aberrant decision-making in anxiety and depression, and reinforcement-learning-based training and intervention.</li>
+    <li><b>Developmental cognitive neuroscience</b>: neurodevelopmental trajectories, early prediction and neural markers of youth anxiety and depression.</li>
+    <li><b>Social decision-making and brain–body interaction</b>: neuropeptide modulation of prosocial learning, interoception (respiration–heartbeat integration), and social and moral decisions in human–AI interaction.</li>
+  </ol>
+  <ol class="ri zh">
+    <li><b>价值决策的计算神经机制</b>：基于颅内电生理（sEEG）与计算建模，研究风险决策、奖赏与惩罚学习中的动态神经信息流与脑网络环路。</li>
+    <li><b>决策与情绪的交互</b>：结合游戏化自然刺激范式与强化学习模型，刻画情绪的动态计算（如情绪预测误差）及其对决策的调节。</li>
+    <li><b>计算精神病学</b>：焦虑、抑郁中的异常决策机制，以及基于强化学习机制的认知训练与干预。</li>
+    <li><b>发育认知神经科学</b>：儿童青少年焦虑抑郁的神经发育轨迹、早期预测与神经标志物。</li>
+    <li><b>社会决策与身心交互</b>：神经肽对亲社会学习的调节，内感受（呼吸–心跳）整合，以及人–AI 互动中的社会与道德决策。</li>
+  </ol>
+  <p class="m en" style="margin-top:12px;font-size:15px">Methods: intracranial and scalp EEG; reinforcement-learning and hierarchical Bayesian models; connectome-based predictive modeling; deep learning; developmental trajectory analysis.</p>
+  <p class="m zh" style="margin-top:12px;font-size:15px">方法：颅内与头皮脑电分析；强化学习与层次贝叶斯建模；基于功能连接的个体预测模型；深度学习；发育轨迹分析。</p>
+</section>
+
+<style>
+.pubs{margin:0;padding-left:22px}
+.pubs li{margin:0 0 14px}
+.pubs i{font-style:italic}
+.pubs .x{font-size:14px}
+</style>
+<section id="publications">
+  <h2><span class="en">Publications</span><span class="zh">学术论文</span></h2>
+  <p class="m" style="font-size:14px"># <span class="en">equal contribution</span><span class="zh">共同第一作者</span> · * <span class="en">corresponding author</span><span class="zh">通讯作者</span></p>
+  <h3><span class="en">Journal articles</span><span class="zh">期刊论文</span></h3>
+  <ol class="pubs">
+    <li><b>Deng, G.</b>, Zhou, Z., Song, K., Ai, H., Zhang, J., Nan, Y., &amp; Xu, P.* (2026). Childhood electroencephalographic signatures predict distinct developmental trajectories to adolescent anxiety and depression. <i>Biological Psychiatry</i>, 100(6), 677–688. <span class="x"><a href="https://www.elsevier.com/about/press-releases/brain-signatures-whisper-warnings-researchers-identify-age-9-as-critical-turning-point-for-anxiety-and-depression">[Press release]</a></span></li>
+    <li><b>Deng, G.</b>, Ai, H., Qin, L., Xu, J., Feng, C.*, &amp; Xu, P.* (2023). Dissociated modulations of intranasal vasopressin on prosocial learning between reward-seeking and punishment-avoidance. <i>Psychological Medicine</i>, 53(12), 5415–5427. <span class="x"><a href="https://pubmed.ncbi.nlm.nih.gov/35983609/">[PubMed]</a></span></li>
+    <li>Chen, S.#, Meng, X.#, <b>Deng, G.#</b>, Yang, X., Yang, X., Yang, J., Cao, F., Xu, S., Zhao, X., Xu, P.*, &amp; Zhou, G.* (in press). Cross-frequency coupling between amygdala and hippocampus in respiration and heartbeat integration. <i>Communications Biology</i>.</li>
+    <li>He, Y., <b>Deng, G.</b>, Liu, C., Gan, T., Cui, F., Luo, Y., &amp; Gu, R.* (2026). Morality meets machine: How evaluator and agent gender shape human–AI moral judgment. <i>International Journal of Human–Computer Interaction</i>, 1–37.</li>
+    <li>He, Y., Gu, R., <b>Deng, G.</b>, Lin, Y., Gan, T., Cui, F., Liu, C., &amp; Luo, Y.* (2024). Psychological and brain responses to artificial intelligence's violation of community ethics. <i>Cyberpsychology, Behavior, and Social Networking</i>, 27(8), 562–570. <span class="x"><a href="https://pubmed.ncbi.nlm.nih.gov/38757680/">[PubMed]</a></span></li>
+  </ol>
+  <h3><span class="en">Manuscripts under review and in preparation</span><span class="zh">在审与在研论文</span></h3>
+  <ol class="pubs">
+    <li><b>Deng, G.</b>, Meng, X., Zhou, X., Zhou, G., Chen, F.*, Menon, V.*, &amp; Xu, P.* Ventral–dorsal neural pathway of human risk decision-making. (in preparation)</li>
+    <li>Tang, C.#, Zhang, Y.#, Chu, M.#, Shu, F.#, <b>Deng, G.</b>, Zhou, X., Zhang, Z., Dong, Q., Qin, S., Zhou, X.*, Luo, Y.*, &amp; Xu, P.* Neural development of fairness norms. (under review)</li>
+    <li>He, Y., <b>Deng, G.*</b>, Zhang, Y., Su, Y., Liu, C., &amp; Gu, R.* The creator is in the creation: How social information shapes evaluations of AI-generated art. (in preparation)</li>
+  </ol>
+  <h3><span class="en">Software</span><span class="zh">软件</span></h3>
+  <ul class="pubs">
+    <li><a href="https://github.com/GuangzhiDeng/MNE_ERP_source_analysis_1.3">MNE_ERP_source_analysis</a> (v1.4)<span class="en">: open-source toolkit for EEG time-domain source analysis.</span><span class="zh">：开源 EEG 时域溯源分析工具包。</span></li>
+    <li><span class="en">Cognitive training systems based on reward learning and on aversive learning, V1.0. China software copyrights 2021SR1796335, 2021SR1796334.</span><span class="zh">基于奖赏学习的认知训练系统 V1.0、基于厌恶学习的认知训练系统 V1.0，计算机软件著作权 2021SR1796335、2021SR1796334。</span></li>
+  </ul>
+</section>
+
+<style>
+.cv{list-style:none;margin:0;padding:0}
+.cv li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;padding:6px 0}
+.cv .d{color:var(--mut);font-size:15px;white-space:nowrap}
+.cv .s{grid-column:1/-1;color:var(--mut);font-size:15px;margin-top:-4px}
+@media(max-width:520px){.cv li{grid-template-columns:minmax(0,1fr)}.cv .d{order:-1}}
+</style>
+<section id="education">
+  <h2><span class="en">Education and positions</span><span class="zh">教育与工作经历</span></h2>
+  <ul class="cv">
+    <li><span><b>Stanford University</b><span class="zh">，斯坦福大学</span></span><span class="d">2026.02 – <span class="en">present</span><span class="zh">至今</span></span><span class="s"><span class="en">Visiting Scholar &amp; Research Associate, Department of Psychiatry and Behavioral Sciences. Supervisor: Prof. Vinod Menon</span><span class="zh">联合培养博士 &amp; Research Associate，医学院精神病学与行为科学系；导师：Vinod Menon 教授</span></span></li>
+    <li><span><b>Beijing Normal University</b><span class="zh">，北京师范大学</span></span><span class="d">2023.09 – <span class="en">present</span><span class="zh">至今</span></span><span class="s"><span class="en">PhD in Psychology (expected 2027). Advisor: Prof. Pengfei Xu</span><span class="zh">心理学博士研究生（预计 2027 年毕业）；导师：徐鹏飞 教授</span></span></li>
+    <li><span><b>Beijing Normal University</b><span class="zh">，北京师范大学</span></span><span class="d">2022.07 – 2023.09</span><span class="s"><span class="en">Research Assistant, lab of Prof. Ke Zhou</span><span class="zh">科研助理，周可教授课题组</span></span></li>
+    <li><span><b>Shenzhen University</b><span class="zh">，深圳大学</span></span><span class="d">2019.09 – 2022.07</span><span class="s"><span class="en">MSc in Psychology. Advisor: Prof. Pengfei Xu</span><span class="zh">心理学硕士；导师：徐鹏飞 教授</span></span></li>
+    <li><span><b>Guangzhou University of Chinese Medicine</b><span class="zh">，广州中医药大学</span></span><span class="d">2015.09 – 2019.07</span><span class="s"><span class="en">BA in Management and BSc in Psychology (dual degree)</span><span class="zh">管理学与心理学双学士</span></span></li>
+  </ul>
+
+  <h2><span class="en">Fellowships and grants</span><span class="zh">基金与资助</span></h2>
+  <ul class="cv">
+    <li><span class="en">Research Stipend, Stanford University School of Medicine</span><span class="zh">斯坦福大学医学院研究资助</span><span class="d">2026 – 2027</span></li>
+    <li><span class="en">China Scholarship Council, State-Sponsored Graduate Program for Building High-Level Universities</span><span class="zh">国家留学基金委国家建设高水平大学公派研究生项目</span><span class="d">2025 – 2026</span></li>
+    <li><span class="en">China Association for Science and Technology, Young Scientific and Technological Talent Cultivation Program (Doctoral Student Special Program)</span><span class="zh">第二届中国科协青年科技人才培育工程博士生专项计划</span><span class="d">2025 – 2026</span></li>
+  </ul>
+  <h3><span class="en">Research projects (participant)</span><span class="zh">参与项目</span></h3>
+  <ul class="pubs m" style="font-size:15px">
+    <li><span class="en">STI2030 Major Project: Chinese School-Age Children Brain and Mind Development Cohort (2021ZD0200500)</span><span class="zh">科技创新 2030"脑科学与类脑研究"重大项目：中国学龄儿童脑智发育队列研究（2021ZD0200500）</span></li>
+    <li><span class="en">NIH R01: Circuit Mechanisms Governing the Default Mode Network (R01MH126518)</span><span class="zh">美国 NIH R01：Circuit Mechanisms Governing the Default Mode Network（R01MH126518）</span></li>
+    <li><span class="en">NSFC General Program: Cognitive-computational neural mechanisms of avoidance in anxious individuals (32371104)</span><span class="zh">国家自然科学基金面上项目：焦虑个体回避行为的认知计算神经机制（32371104）</span></li>
+    <li><span class="en">National Space Brain Science Program: Exploration–exploitation decisions of astronauts in space (HYZHXMN01012)</span><span class="zh">国家空间脑科学项目：太空中航天员探索–利用决策变化模式与机制（HYZHXMN01012）</span></li>
+    <li><span class="en">NSFC General Program: The loss-aversion dominance hypothesis (31871137)</span><span class="zh">国家自然科学基金面上项目：损失规避支配假说的提出与验证（31871137）</span></li>
+  </ul>
+</section>
+
+<section id="honors">
+  <h2><span class="en">Honors and awards</span><span class="zh">奖项与荣誉</span></h2>
+  <ul class="cv">
+    <li><span class="en">First Prize, Outstanding Paper Award (ranked first), Guangdong Society of Cognitive Science Annual Meeting</span><span class="zh">广东省认知科学学会学术年会优秀论文奖一等奖（排名第一）</span><span class="d">2025</span></li>
+    <li><span class="en">First-Class Academic Scholarship, Beijing Normal University</span><span class="zh">北京师范大学学业奖学金一等奖</span><span class="d">2024 – 2025</span></li>
+    <li><span class="en">Academic Innovation Award (Second Prize), Beijing Normal University</span><span class="zh">北京师范大学学术创新奖二等奖</span><span class="d">2023 – 2024</span></li>
+    <li><span class="en">Freshman Scholarship, Beijing Normal University</span><span class="zh">北京师范大学新生奖学金</span><span class="d">2023 – 2024</span></li>
+    <li><span class="en">Second-Class Academic Scholarship, Shenzhen University</span><span class="zh">深圳大学学业奖学金二等奖</span><span class="d">2019 – 2020</span></li>
+  </ul>
+
+  <h2><span class="en">Presentations</span><span class="zh">学术报告</span></h2>
+  <ul class="cv">
+    <li><span class="en">Poster, Neuroscience 2026 (Society for Neuroscience Annual Meeting), Washington, D.C.</span><span class="zh">海报，Neuroscience 2026（美国神经科学学会年会），华盛顿</span><span class="d">2026.11</span></li>
+    <li><span class="en">Poster, China–British Psychological and Health Assessment Conference</span><span class="zh">海报，中英心理与健康测评大会</span><span class="d">2025.06</span></li>
+    <li><span class="en">Talk, 2025 Annual Meeting of the Guangdong Society of Cognitive Science</span><span class="zh">口头报告，广东省认知科学学会 2025 学术年会</span><span class="d">2025.04</span></li>
+  </ul>
+
+  <h2><span class="en">Service</span><span class="zh">学术服务</span></h2>
+  <ul class="pubs">
+    <li><span class="en">Ad hoc reviewer: <i>Nature Communications</i>, <i>Biological Psychiatry</i>, <i>Neuroscience &amp; Biobehavioral Reviews</i></span><span class="zh">期刊匿名审稿人：<i>Nature Communications</i>、<i>Biological Psychiatry</i>、<i>Neuroscience &amp; Biobehavioral Reviews</i></span></li>
+    <li><span class="en">Member, Society for Neuroscience</span><span class="zh">美国神经科学学会（SfN）会员</span></li>
+    <li><span class="en">Research mentoring of PhD and undergraduate students; teaching assistantships</span><span class="zh">指导博士生与本科生科研；担任课程助教</span></li>
+  </ul>
+</section>
+
+<style>
+#contact .cv li{grid-template-columns:7.5em minmax(0,1fr)}
+#contact .cv .k{color:var(--mut);font-size:15px}
+footer{margin:48px 0 40px;font-size:14px;color:var(--mut)}
+@media(max-width:520px){#contact .cv li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact">
+  <h2><span class="en">Contact</span><span class="zh">联系方式</span></h2>
+  <ul class="cv">
+    <li><span class="k">Email</span><span>guangzhideng@mail.bnu.edu.cn · gdeng@stanford.edu</span></li>
+    <li><span class="k"><span class="en">Address</span><span class="zh">地址</span></span><span><span class="en">Faculty of Psychology, Beijing Normal University, Beijing, China<br>Department of Psychiatry and Behavioral Sciences, Stanford University, Stanford, CA, USA</span><span class="zh">北京师范大学心理学部，北京<br>斯坦福大学医学院精神病学与行为科学系，美国加州</span></span></li>
+  </ul>
+  <footer><span class="en">Last updated December 2026</span><span class="zh">更新于 2026 年 12 月</span></footer>
+</section>
+</main>
+
+<script>
+{
+  const root = document.documentElement;
+  const set = l => {
+    root.dataset.l = l;
+    root.lang = l === 'zh' ? 'zh-CN' : 'en';
+    try { localStorage.setItem('gd-lang', l); } catch (e) {}
+  };
+  const fromHash = () => { const h = location.hash.slice(1); return h === 'zh' || h === 'en' ? h : null; };
+  let saved = null;
+  try { saved = localStorage.getItem('gd-lang'); } catch (e) {}
+  const nav = (navigator.language || '').toLowerCase().startsWith('zh') ? 'zh' : 'en';
+  set(fromHash() || saved || nav);
+  addEventListener('hashchange', () => { const h = fromHash(); if (h) set(h); });
+  document.getElementById('lang').addEventListener('click', () => {
+    const next = root.dataset.l === 'zh' ? 'en' : 'zh';
+    set(next);
+    location.hash = next;
+  });
+}
+</script>
+</body>
+</html>
